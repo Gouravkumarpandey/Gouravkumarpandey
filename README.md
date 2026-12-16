@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.webp" width="184" height="64" alt="A fox in a snowy mountain landscape">
+<img src="./code-rain.gif" width="408" alt="Animated green code rain">
 
 <h2>✨ Hi, I’m Gourav Kumar Pandey ✨</h2>
 
