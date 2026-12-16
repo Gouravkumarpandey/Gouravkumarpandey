@@ -1,8 +1,4 @@
-```js
-console.log("Hey, I’m Gourav Kumar Pandey! 👋");
-
-const roles = ["Software Developer", "Full Stack Developer"];
-```
+<img src="./scrolling-intro.svg" width="100%" alt="Hey, I’m Gourav Kumar Pandey! Software Developer and Full Stack Developer">
 
 I’m **Gourav Kumar Pandey**, a full-stack developer based in Jamshedpur, India. I graduated from Arka Jain University in 2026 with a B.Tech in Computer Science and Engineering and completed internships at NIT Jamshedpur and TechMantra Global.
 
