@@ -1,6 +1,6 @@
 <img src="./scrolling-intro.svg" width="100%" alt="Hey, I’m Gourav Kumar Pandey! Software Developer and Full Stack Developer">
 
-**Full-Stack Developer (MERN & Spring Boot) | Blockchain Enthusiast | Ex-Intern @ NIT Jamshedpur & TechMantra Global**
+Hey, I’m **Gourav Kumar Pandey**, a Software Developer skilled in **MERN Stack, Spring Boot, TypeScript, and Blockchain**. I build scalable web applications, real-time communication systems, RESTful APIs, and decentralized applications, with a strong foundation in data structures, algorithms, and system design.
 
 ## 🚀 Expertise
 
