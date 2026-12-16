@@ -4,9 +4,11 @@
 
 [LinkedIn](https://www.linkedin.com/in/gouravkumarpandey/) · [Email](mailto:kumarpandeygourav@gmail.com) · [LeetCode](https://leetcode.com/Gouravkrpandey/) · [X](https://x.com/gouravkrpandey8)
 
-I build web applications with React, Node.js, and TypeScript. I’m especially interested in how backend systems keep people in sync, from routing support tickets to connecting browsers for a video call.
+![GitHub overview, hourly and weekday commit activity, 3D commit calendar and primary languages](./metrics.svg)
 
-I graduated from Arka Jain University in 2026 with a B.Tech in Computer Science and Engineering. I’m open to software engineering roles and open-source collaborations.
+### Technologies
+
+![TypeScript, JavaScript, React, Next.js, Node.js, Express, Java, Spring, C++, Python, PostgreSQL, MongoDB, Docker, AWS and Git](https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,java,spring,cpp,py,postgres,mongodb,docker,aws,git&theme=dark)
 
 ## Selected projects
 
@@ -22,10 +24,3 @@ I graduated from Arka Jain University in 2026 with a B.Tech in Computer Science 
 - **NIT Jamshedpur** · Blockchain Intern · May–August 2025
 - **TechMantra Global** · Spring Boot Intern · May–July 2024
 - **Arka Jain University** · Served as IEEE Student Branch Chairperson and Technical Lead for GDG on Campus.
-
-## Technical skills
-
-- **Languages** — TypeScript, JavaScript, Java, C++, Python, SQL
-- **Frontend** — React, Next.js, Tailwind CSS
-- **Backend** — Node.js, Express, Spring Boot, Socket.IO, WebRTC
-- **Databases and tools** — PostgreSQL, MongoDB, MySQL, Docker, Git, AWS
