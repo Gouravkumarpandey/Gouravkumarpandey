@@ -1,8 +1,6 @@
 <img src="./scrolling-intro.svg" width="100%" alt="Hey, I’m Gourav Kumar Pandey! Software Developer and Full Stack Developer">
 
-I’m a **2026 Computer Science and Engineering graduate** from Arka Jain University. I build full-stack applications with **React, Node.js, and TypeScript**, with a focus on real-time communication and backend APIs. During my internships, I worked on blockchain at **NIT Jamshedpur** and developed backend services with Spring Boot at **TechMantra Global**.
-
-Based in Jamshedpur, India, I’m open to **software engineering and full-stack development roles**.
+I’m a **Software Engineer** who builds real-time communication systems, full-stack web applications, and REST APIs. I work primarily with **TypeScript, React, and Node.js**, using PostgreSQL and MongoDB for data storage.
 
 ## 🚀 Expertise
 
