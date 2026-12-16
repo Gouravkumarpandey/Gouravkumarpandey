@@ -6,13 +6,13 @@ Based in Jamshedpur, India, I’m open to **software engineering and full-stack 
 
 ## 🚀 Expertise
 
-I build React interfaces and Node.js services for applications that need real-time updates. In [QuickFix](https://github.com/Gouravkumarpandey/QuickFix-AI-driven-complaint-management-system), users can track complaints as agents work on them. In my [video chat app](https://github.com/Gouravkumarpandey/Video-chat-app), I used WebSockets through Socket.IO to connect participants for WebRTC calls.
+My strongest areas are **full-stack development, REST API design, and real-time communication**. I build React interfaces, develop backend services with Node.js and Express, and use WebSockets and Socket.IO to keep connected users in sync.
 
-- **CS fundamentals** — Data structures and algorithms, complexity analysis, object-oriented programming and design (OOP/OOD), system design, and software engineering.
-- **Backend and databases** — REST APIs with Node.js and Express.js, SQL with MySQL and PostgreSQL, document storage with MongoDB, caching with Redis, and Firebase integration.
-- **Frontend** — React.js with Redux and React Router, styled with Tailwind CSS and Material-UI.
-- **Cloud and tooling** — AWS (EC2, S3, RDS), Docker, Git and GitHub, CI/CD, API testing with Postman, automated tests with Jest, and API documentation with Swagger.
-- **Security** — JWT authentication, role-based access control, and symmetric and asymmetric encryption.
+- **Frontend** — I build reusable components with React and TypeScript, manage state with Redux, and create responsive layouts with Tailwind CSS and Material UI.
+- **Data management** — I design relational schemas and write SQL queries for PostgreSQL and MySQL. I also work with MongoDB, Redis caching, and Firebase.
+- **Application security** — I implement JWT authentication and role-based access control, and understand when to use symmetric and asymmetric encryption.
+- **Testing and delivery** — I test code with Jest, validate APIs with Postman, and document endpoints with Swagger. I work with Git, GitHub, Docker, CI/CD, and AWS services including EC2, S3, and RDS.
+- **Software design** — I use data structures, algorithms, and complexity analysis to evaluate performance trade-offs, and apply object-oriented design and system design principles to organize applications.
 
 ## 💻 Tech Stack
 
