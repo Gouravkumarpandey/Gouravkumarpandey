@@ -14,7 +14,8 @@ I build React interfaces and Node.js services for applications that need real-ti
 
 ## 💻 Tech Stack
 
-<img align="right" width="210" src="./octocat.png" alt="GitHub Octocat with a jetpack">
+<img align="right" width="20%" src="https://raw.githubusercontent.com/darostegui/darostegui/main/octocat-moving.gif" alt="Animated Octocat">
+<img align="right" width="23%" src="./octocat.png" alt="GitHub Octocat with a jetpack">
 
 <p>
 <img src="https://skillicons.dev/icons?i=c" alt="C" title="C" width="40" height="40"> <img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" width="40" height="40"> <img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java" width="40" height="40"> <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="40" height="40"> <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="40" height="40"> <img src="https://skillicons.dev/icons?i=html" alt="HTML5" title="HTML5" width="40" height="40"> <img src="https://skillicons.dev/icons?i=css" alt="CSS3" title="CSS3" width="40" height="40">
