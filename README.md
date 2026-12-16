@@ -18,7 +18,7 @@ I build React interfaces and Node.js services for applications that need real-ti
 
 ## 💻 Tech Stack
 
-<img align="right" width="20%" src="https://github.fans/Israeli-Octocat.png" alt="Israeli Octocat">
+<img align="right" width="20%" src="https://camo.githubusercontent.com/18ea50eaefff0cc16f43d35a3bbeb5e7de1feaa22adeec04b24a523348f63532/68747470733a2f2f6d796f63746f6361742e636f6d2f6173736574732f696d616765732f626173652d6f63746f6361742e737667" alt="Classic Octocat">
 <img align="right" width="23%" src="./octocat.png" alt="GitHub Octocat with a jetpack">
 
 <p>
