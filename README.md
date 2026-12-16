@@ -14,6 +14,12 @@ I build React interfaces and Node.js services for applications that need real-ti
 
 ## 💻 Tech Stack
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./stack-night.gif">
+  <source media="(prefers-color-scheme: light)" srcset="./stack-light.gif">
+  <img align="right" width="43%" src="./stack-light.gif" alt="Animated floating island with a flowering tree and a traveler">
+</picture>
+
 <p>
 <img src="https://skillicons.dev/icons?i=c" alt="C" title="C" width="40" height="40"> <img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" width="40" height="40"> <img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java" width="40" height="40"> <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="40" height="40"> <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="40" height="40"> <img src="https://skillicons.dev/icons?i=html" alt="HTML5" title="HTML5" width="40" height="40"> <img src="https://skillicons.dev/icons?i=css" alt="CSS3" title="CSS3" width="40" height="40">
 <br>
@@ -23,6 +29,8 @@ I build React interfaces and Node.js services for applications that need real-ti
 <br>
 <img src="https://skillicons.dev/icons?i=aws" alt="AWS (EC2, S3, RDS)" title="AWS (EC2, S3, RDS)" width="40" height="40"> <img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" width="40" height="40"> <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="40" height="40"> <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="40" height="40"> <img src="https://skillicons.dev/icons?i=githubactions" alt="CI/CD (GitHub Actions)" title="CI/CD (GitHub Actions)" width="40" height="40"> <img src="https://skillicons.dev/icons?i=postman" alt="Postman" title="Postman" width="40" height="40"> <img src="https://skillicons.dev/icons?i=jest" alt="Jest" title="Jest" width="40" height="40"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" alt="Swagger" title="Swagger" width="40" height="40">
 </p>
+
+<br clear="both">
 
 ## 🌐 Socials
 
