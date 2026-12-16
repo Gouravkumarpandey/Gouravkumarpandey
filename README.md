@@ -1,6 +1,6 @@
 <img src="./scrolling-intro.svg" width="100%" alt="Hey, I’m Gourav Kumar Pandey! Software Developer and Full Stack Developer">
 
-I’m a **Software Engineer** who builds real-time communication systems, full-stack web applications, and REST APIs. I work primarily with **TypeScript, React, and Node.js**, using PostgreSQL and MongoDB for data storage.
+**Full-Stack Developer (MERN & Spring Boot) | Blockchain Enthusiast | Ex-Intern @ NIT Jamshedpur & TechMantra Global**
 
 ## 🚀 Expertise
 
