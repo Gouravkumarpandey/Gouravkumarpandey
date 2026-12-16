@@ -1,6 +1,8 @@
 <img src="./scrolling-intro.svg" width="100%" alt="Hey, I’m Gourav Kumar Pandey! Software Developer and Full Stack Developer">
 
-I’m **Gourav Kumar Pandey**, a full-stack developer based in Jamshedpur, India. I graduated from Arka Jain University in 2026 with a B.Tech in Computer Science and Engineering and completed internships at NIT Jamshedpur and TechMantra Global.
+I’m a **2026 Computer Science and Engineering graduate** from Arka Jain University. I build full-stack applications with **React, Node.js, and TypeScript**, with a focus on real-time communication and backend APIs. During my internships, I worked on blockchain at **NIT Jamshedpur** and developed backend services with Spring Boot at **TechMantra Global**.
+
+Based in Jamshedpur, India, I’m open to **software engineering and full-stack development roles**.
 
 ## 🚀 Expertise
 
