@@ -1,64 +1,29 @@
-<div align="center">
+# 👋 Hi there
 
-<img src="./code-rain.gif" width="408" alt="Animated green code rain">
+I’m **Gourav Kumar Pandey**, a full-stack developer based in Jamshedpur, India. I graduated from Arka Jain University in 2026 with a B.Tech in Computer Science and Engineering and completed internships at NIT Jamshedpur and TechMantra Global.
 
-<h2>✨ Hi, I’m Gourav Kumar Pandey ✨</h2>
+## 🚀 Expertise
 
-<strong>Full-stack developer · Jamshedpur, India</strong>
+I build React interfaces and Node.js services for applications that need real-time updates. In [QuickFix](https://github.com/Gouravkumarpandey/QuickFix-AI-driven-complaint-management-system), users can track complaints as agents work on them. In my [video chat app](https://github.com/Gouravkumarpandey/Video-chat-app), I used WebSockets through Socket.IO to connect participants for WebRTC calls.
 
-<p>I build web apps with React, Node.js, and TypeScript. My projects include a real-time help desk, a browser-based video chat app, and a tool that finds duplicate files by comparing their contents.</p>
+- **CS fundamentals** — Data structures and algorithms, complexity analysis, object-oriented programming and design (OOP/OOD), system design, and software engineering.
+- **Backend and databases** — REST APIs with Node.js and Express.js, SQL with MySQL and PostgreSQL, document storage with MongoDB, caching with Redis, and Firebase integration.
+- **Frontend** — React.js with Redux and React Router, styled with Tailwind CSS and Material-UI.
+- **Cloud and tooling** — AWS (EC2, S3, RDS), Docker, Git and GitHub, CI/CD, API testing with Postman, automated tests with Jest, and API documentation with Swagger.
+- **Security** — JWT authentication, role-based access control, and symmetric and asymmetric encryption.
 
-<p>I graduated from Arka Jain University in 2026 with a B.Tech in Computer Science and Engineering. I explored blockchain at NIT Jamshedpur and worked with Spring Boot at TechMantra Global.</p>
+## 💻 Tech Stack
 
-<h3>✨ Languages and Tools ✨</h3>
-
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&amp;logo=javascript&amp;logoColor=white">
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white">
-<img alt="Java" src="https://img.shields.io/badge/Java-B65319?style=for-the-badge">
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
-<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white">
+<p>
+<img src="https://skillicons.dev/icons?i=c" alt="C" title="C" width="40" height="40"> <img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" width="40" height="40"> <img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java" width="40" height="40"> <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="40" height="40"> <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="40" height="40"> <img src="https://skillicons.dev/icons?i=html" alt="HTML5" title="HTML5" width="40" height="40"> <img src="https://skillicons.dev/icons?i=css" alt="CSS3" title="CSS3" width="40" height="40">
 <br>
-<img alt="React" src="https://img.shields.io/badge/React-087EA4?style=for-the-badge&amp;logo=react&amp;logoColor=white">
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-181818?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white">
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-388438?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white">
-<img alt="Express" src="https://img.shields.io/badge/Express-414141?style=for-the-badge&amp;logo=express&amp;logoColor=white">
-<img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-478321?style=for-the-badge&amp;logo=springboot&amp;logoColor=white">
+<img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" width="40" height="40"> <img src="https://skillicons.dev/icons?i=express" alt="Express.js" title="Express.js" width="40" height="40"> <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" title="MySQL" width="40" height="40"> <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" title="PostgreSQL" width="40" height="40"> <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" title="MongoDB" width="40" height="40"> <img src="https://skillicons.dev/icons?i=redis" alt="Redis" title="Redis" width="40" height="40"> <img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="40" height="40">
 <br>
-<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-167548?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white">
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white">
-<img alt="Git" src="https://img.shields.io/badge/Git-E34F26?style=for-the-badge&amp;logo=git&amp;logoColor=white">
-<img alt="Docker" src="https://img.shields.io/badge/Docker-1676CD?style=for-the-badge&amp;logo=docker&amp;logoColor=white">
-<img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge">
+<img src="https://skillicons.dev/icons?i=react" alt="React.js" title="React.js" width="40" height="40"> <img src="https://skillicons.dev/icons?i=redux" alt="Redux" title="Redux" width="40" height="40"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactrouter/reactrouter-original.svg" alt="React Router" title="React Router" width="40" height="40"> <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" title="Tailwind CSS" width="40" height="40"> <img src="https://skillicons.dev/icons?i=materialui" alt="Material-UI" title="Material-UI" width="40" height="40"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg" alt="WebSockets (Socket.IO)" title="WebSockets (Socket.IO)" width="40" height="40">
+<br>
+<img src="https://skillicons.dev/icons?i=aws" alt="AWS (EC2, S3, RDS)" title="AWS (EC2, S3, RDS)" width="40" height="40"> <img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" width="40" height="40"> <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="40" height="40"> <img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="40" height="40"> <img src="https://skillicons.dev/icons?i=githubactions" alt="CI/CD (GitHub Actions)" title="CI/CD (GitHub Actions)" width="40" height="40"> <img src="https://skillicons.dev/icons?i=postman" alt="Postman" title="Postman" width="40" height="40"> <img src="https://skillicons.dev/icons?i=jest" alt="Jest" title="Jest" width="40" height="40"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" alt="Swagger" title="Swagger" width="40" height="40">
+</p>
 
-<h3>✨ Contact Me ✨</h3>
+## 🌐 Socials
 
-<p>I’m open to software engineering roles and open-source collaborations.</p>
-
-<a href="mailto:kumarpandeygourav@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-C43B30?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
-<a href="https://www.linkedin.com/in/gouravkumarpandey/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-<a href="https://leetcode.com/Gouravkrpandey/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-333333?style=for-the-badge&amp;logo=leetcode&amp;logoColor=white"></a>
-<a href="https://x.com/gouravkrpandey8"><img alt="X" src="https://img.shields.io/badge/X-141414?style=for-the-badge&amp;logo=x&amp;logoColor=white"></a>
-
-<br><br>
-
-<img src="./metrics.svg" width="100%" alt="GitHub statistics, commit activity and primary languages">
-
-</div>
-
-<details>
-<summary><strong>Selected projects and experience</strong></summary>
-
-| Project | What I built |
-| --- | --- |
-| [QuickFix](https://github.com/Gouravkumarpandey/QuickFix-AI-driven-complaint-management-system) | A help desk where users track complaints in real time and agents manage assignments, status updates, and escalations. |
-| [Duplicate Detection](https://github.com/Gouravkumarpandey/Duplicate-Detection) | A Java and React application that compares file contents using hashes and organizes files with configurable rules. |
-| [Video Chat](https://github.com/Gouravkumarpandey/Video-chat-app) | A browser-based calling app that uses Socket.IO for signaling and WebRTC for peer-to-peer audio and video in private rooms. |
-| [DigiArogya](https://github.com/Gouravkumarpandey/DigiArogya) | A healthcare prototype that uses Solidity smart contracts to manage access to medical records stored on IPFS. |
-
-## Experience and leadership
-
-- **NIT Jamshedpur** · Blockchain Intern · May–August 2025
-- **TechMantra Global** · Spring Boot Intern · May–July 2024
-- **Arka Jain University** · Served as IEEE Student Branch Chairperson and Technical Lead for GDG on Campus.
-
-</details>
+[LinkedIn](https://www.linkedin.com/in/gouravkumarpandey/) · [LeetCode](https://leetcode.com/Gouravkrpandey/) · [X](https://x.com/gouravkrpandey8) · [Email](mailto:kumarpandeygourav@gmail.com)
