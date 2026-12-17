@@ -23,6 +23,35 @@ I’m a **Software Development Engineer** with full-stack expertise in **TypeScr
 
 <br clear="both">
 
-## 🌐 Socials
+## Featured Projects
 
-[LinkedIn](https://www.linkedin.com/in/gouravkumarpandey/) · [LeetCode](https://leetcode.com/Gouravkrpandey/) · [X](https://x.com/gouravkrpandey8) · [Email](mailto:kumarpandeygourav@gmail.com)
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Gouravkumarpandey/QuickFix-AI-driven-complaint-management-system">QuickFix</a></h3>
+<p><strong>Complaint management</strong></p>
+<p>QuickFix routes complaints to available agents and shows customers live status updates. Customers can follow a case without repeatedly contacting support.</p>
+<p><strong>Tools</strong> · React, Node.js, Express, MongoDB, Socket.IO</p>
+</td>
+<td width="50%" valign="top">
+<h3>FinPay</h3>
+<p><strong>Blockchain payment SDK</strong></p>
+<p>Developers can test payments and refunds on blockchain testnets. Idempotency keys prevent duplicate payment requests during retries, and signed webhooks let merchants verify updates.</p>
+<p><strong>Tools</strong> · TypeScript, Node.js, PostgreSQL, Solidity, Hardhat</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Gouravkumarpandey/SOEIT-Acheivement-portal">SOEIT Achievement Portal</a></h3>
+<p><strong>Student achievement tracking</strong></p>
+<p>Arka Jain University students submit achievements and certificates in one place. Faculty can verify submissions and track progress without collecting records across emails and spreadsheets.</p>
+<p><strong>Tools</strong> · React, React Native, Node.js, Express, Turso (libSQL)</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Gouravkumarpandey/DigiArogya">DigiArogya</a></h3>
+<p><strong>Patient-controlled health records</strong></p>
+<p>This prototype lets patients grant doctors access to medical records. It gives patients control over who can view their reports when they consult a new provider.</p>
+<p><strong>Tools</strong> · React, Solidity, MetaMask, IPFS, Truffle</p>
+</td>
+</tr>
+</table>
