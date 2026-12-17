@@ -21,6 +21,8 @@ I’m a **Software Development Engineer** with full-stack expertise in **TypeScr
 
 <br clear="both">
 
-## Contact
+## Open Source & Collaboration
 
-[kumarpandeygourav@gmail.com](mailto:kumarpandeygourav@gmail.com)
+I’m open to contributing to open-source projects, especially developer tools, backend services, and real-time applications. If you’re looking for a collaborator, email me with a link to your repository and a brief description of what you’re building.
+
+**Email** · [kumarpandeygourav@gmail.com](mailto:kumarpandeygourav@gmail.com)
