@@ -1,16 +1,6 @@
 <img src="./scrolling-intro.svg" width="100%" alt="Hey, I’m Gourav Kumar Pandey! Software Developer and Full Stack Developer">
 
-Hey, I’m **Gourav Kumar Pandey**, a Software Developer skilled in **MERN Stack, Spring Boot, TypeScript, and Blockchain**. I build scalable web applications, real-time communication systems, RESTful APIs, and decentralized applications, with a strong foundation in data structures, algorithms, and system design.
-
-## 🚀 Expertise
-
-My strongest areas are **full-stack development, REST API design, and real-time communication**. I build React interfaces, develop backend services with Node.js and Express, and use WebSockets and Socket.IO to keep connected users in sync.
-
-- **Frontend** — I build reusable components with React and TypeScript, manage state with Redux, and create responsive layouts with Tailwind CSS and Material UI.
-- **Data management** — I design relational schemas and write SQL queries for PostgreSQL and MySQL. I also work with MongoDB, Redis caching, and Firebase.
-- **Application security** — I implement JWT authentication and role-based access control, and understand when to use symmetric and asymmetric encryption.
-- **Testing and delivery** — I test code with Jest, validate APIs with Postman, and document endpoints with Swagger. I work with Git, GitHub, Docker, CI/CD, and AWS services including EC2, S3, and RDS.
-- **Software design** — I use data structures, algorithms, and complexity analysis to evaluate performance trade-offs, and apply object-oriented design and system design principles to organize applications.
+Hey, I’m **Gourav Kumar Pandey**, a software developer working with the **MERN stack, Spring Boot, TypeScript, and blockchain**. I build full-stack web applications and decentralized apps, use WebSockets for real-time updates, and design REST APIs with JWT authentication and role-based access control.
 
 ## 💻 Tech Stack
 
