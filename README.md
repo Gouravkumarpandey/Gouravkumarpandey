@@ -5,7 +5,7 @@
   <img src="https://komarev.com/ghpvc/?username=Gouravkumarpandey&amp;label=PROFILE%20VIEWS&amp;color=1075ad&amp;style=for-the-badge" alt="Profile views">
 </p>
 
-Hey, I’m **Gourav Kumar Pandey**, a **Software Development Engineer** with full-stack expertise in **TypeScript, the MERN stack, and Spring Boot**. I design and build web applications backed by secure REST APIs with JWT authentication and role-based access control. I use WebSockets to deliver real-time features and have hands-on experience with Next.js and AWS. I focus on clean, maintainable code and scalable system design, taking ownership from concept to deployment.
+I’m a **Software Development Engineer** with full-stack expertise in **TypeScript, the MERN stack, and Spring Boot**. I design and build web applications backed by secure REST APIs with JWT authentication and role-based access control. I use WebSockets to deliver real-time features and have hands-on experience with Next.js and AWS. I focus on clean, maintainable code and scalable system design, taking ownership from concept to deployment.
 
 ## 💻 Tech Stack
 
