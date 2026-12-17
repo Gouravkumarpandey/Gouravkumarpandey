@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="498" viewBox="0 0 1000 498" font-family="DejaVu Sans, sans-serif">
 <rect x="0" y="0" width="1000" height="498" rx="16" fill="#0d1117"/>
 <text x="28" y="36" font-size="17" fill="#58a6ff" font-weight="600" text-anchor="start">GitHub overview</text>
-<text x="970" y="36" font-size="14" fill="#a4b1c1" font-weight="400" text-anchor="end">16 Dec 2026</text>
+<text x="970" y="36" font-size="14" fill="#a4b1c1" font-weight="400" text-anchor="end">17 Dec 2026</text>
 <text x="28" y="82" font-size="30" fill="#f0f6fc" font-weight="700" text-anchor="start">58</text>
 <text x="28" y="106" font-size="14" fill="#a4b1c1" font-weight="400" text-anchor="start">Public repositories</text>
-<text x="272" y="82" font-size="30" fill="#f0f6fc" font-weight="700" text-anchor="start">10</text>
+<text x="272" y="82" font-size="30" fill="#f0f6fc" font-weight="700" text-anchor="start">9</text>
 <text x="272" y="106" font-size="14" fill="#a4b1c1" font-weight="400" text-anchor="start">Followers</text>
 <text x="516" y="82" font-size="30" fill="#f0f6fc" font-weight="700" text-anchor="start">1</text>
 <text x="516" y="106" font-size="14" fill="#a4b1c1" font-weight="400" text-anchor="start">Stars received</text>
@@ -15,59 +15,57 @@
 <text x="514" y="163" font-size="17" fill="#58a6ff" font-weight="600" text-anchor="start">Commit calendar</text>
 <text x="28" y="187" font-size="14" fill="#a4b1c1" font-weight="400" text-anchor="start">Latest 100 public commits · IST</text>
 <text x="514" y="187" font-size="14" fill="#a4b1c1" font-weight="400" text-anchor="start">Same sample · last 26 weeks</text>
-<rect x="28" y="232" width="12" height="38" rx="3" fill="#3fb950"/>
+<rect x="28" y="265" width="12" height="5" rx="3" fill="#3fb950"/>
 <text x="34.0" y="291" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">0</text>
-<rect x="46" y="243" width="12" height="27" rx="3" fill="#3fb950"/>
-<rect x="64" y="259" width="12" height="11" rx="3" fill="#3fb950"/>
-<rect x="82" y="259" width="12" height="11" rx="3" fill="#3fb950"/>
+<rect x="46" y="262" width="12" height="8" rx="3" fill="#3fb950"/>
+<rect x="64" y="268" width="12" height="2" rx="3" fill="#30363d"/>
+<rect x="82" y="268" width="12" height="2" rx="3" fill="#30363d"/>
 <text x="88.0" y="291" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">3</text>
 <rect x="100" y="268" width="12" height="2" rx="3" fill="#30363d"/>
 <rect x="118" y="268" width="12" height="2" rx="3" fill="#30363d"/>
 <rect x="136" y="268" width="12" height="2" rx="3" fill="#30363d"/>
 <text x="142.0" y="291" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">6</text>
-<rect x="154" y="268" width="12" height="2" rx="3" fill="#30363d"/>
-<rect x="172" y="243" width="12" height="27" rx="3" fill="#3fb950"/>
-<rect x="190" y="227" width="12" height="43" rx="3" fill="#3fb950"/>
+<rect x="154" y="205" width="12" height="65" rx="3" fill="#3fb950"/>
+<rect x="172" y="251" width="12" height="19" rx="3" fill="#3fb950"/>
+<rect x="190" y="248" width="12" height="22" rx="3" fill="#3fb950"/>
 <text x="196.0" y="291" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">9</text>
-<rect x="208" y="248" width="12" height="22" rx="3" fill="#3fb950"/>
-<rect x="226" y="227" width="12" height="43" rx="3" fill="#3fb950"/>
+<rect x="208" y="265" width="12" height="5" rx="3" fill="#3fb950"/>
+<rect x="226" y="254" width="12" height="16" rx="3" fill="#3fb950"/>
 <rect x="244" y="268" width="12" height="2" rx="3" fill="#30363d"/>
 <text x="250.0" y="291" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">12</text>
 <rect x="262" y="268" width="12" height="2" rx="3" fill="#30363d"/>
-<rect x="280" y="254" width="12" height="16" rx="3" fill="#3fb950"/>
-<rect x="298" y="243" width="12" height="27" rx="3" fill="#3fb950"/>
+<rect x="280" y="262" width="12" height="8" rx="3" fill="#3fb950"/>
+<rect x="298" y="259" width="12" height="11" rx="3" fill="#3fb950"/>
 <text x="304.0" y="291" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">15</text>
-<rect x="316" y="221" width="12" height="49" rx="3" fill="#3fb950"/>
-<rect x="334" y="248" width="12" height="22" rx="3" fill="#3fb950"/>
-<rect x="352" y="205" width="12" height="65" rx="3" fill="#3fb950"/>
+<rect x="316" y="256" width="12" height="14" rx="3" fill="#3fb950"/>
+<rect x="334" y="262" width="12" height="8" rx="3" fill="#3fb950"/>
+<rect x="352" y="246" width="12" height="24" rx="3" fill="#3fb950"/>
 <text x="358.0" y="291" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">18</text>
-<rect x="370" y="216" width="12" height="54" rx="3" fill="#3fb950"/>
-<rect x="388" y="248" width="12" height="22" rx="3" fill="#3fb950"/>
-<rect x="406" y="259" width="12" height="11" rx="3" fill="#3fb950"/>
+<rect x="370" y="267" width="12" height="3" rx="3" fill="#3fb950"/>
+<rect x="388" y="268" width="12" height="2" rx="3" fill="#30363d"/>
+<rect x="406" y="267" width="12" height="3" rx="3" fill="#3fb950"/>
 <text x="412.0" y="291" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">21</text>
-<rect x="424" y="243" width="12" height="27" rx="3" fill="#3fb950"/>
-<rect x="442" y="243" width="12" height="27" rx="3" fill="#3fb950"/>
+<rect x="424" y="251" width="12" height="19" rx="3" fill="#3fb950"/>
+<rect x="442" y="229" width="12" height="41" rx="3" fill="#3fb950"/>
 <text x="28" y="337" font-size="17" fill="#58a6ff" font-weight="600" text-anchor="start">Commits by weekday</text>
-<rect x="28" y="397" width="42" height="44" rx="3" fill="#3fb950"/>
-<text x="49.0" y="391" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">17</text>
+<rect x="28" y="439" width="42" height="2" rx="3" fill="#30363d"/>
 <text x="49.0" y="462" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">Mon</text>
-<rect x="90" y="397" width="42" height="44" rx="3" fill="#3fb950"/>
-<text x="111.0" y="391" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">17</text>
+<rect x="90" y="405" width="42" height="36" rx="3" fill="#3fb950"/>
+<text x="111.0" y="399" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">16</text>
 <text x="111.0" y="462" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">Tue</text>
-<rect x="152" y="410" width="42" height="31" rx="3" fill="#3fb950"/>
-<text x="173.0" y="404" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">12</text>
+<rect x="152" y="378" width="42" height="63" rx="3" fill="#3fb950"/>
+<text x="173.0" y="372" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">28</text>
 <text x="173.0" y="462" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">Wed</text>
-<rect x="214" y="415" width="42" height="26" rx="3" fill="#3fb950"/>
-<text x="235.0" y="409" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">10</text>
+<rect x="214" y="376" width="42" height="65" rx="3" fill="#3fb950"/>
+<text x="235.0" y="370" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">29</text>
 <text x="235.0" y="462" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">Thu</text>
-<rect x="276" y="428" width="42" height="13" rx="3" fill="#3fb950"/>
-<text x="297.0" y="422" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">5</text>
+<rect x="276" y="439" width="42" height="2" rx="3" fill="#30363d"/>
 <text x="297.0" y="462" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">Fri</text>
-<rect x="338" y="405" width="42" height="36" rx="3" fill="#3fb950"/>
-<text x="359.0" y="399" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">14</text>
+<rect x="338" y="428" width="42" height="13" rx="3" fill="#3fb950"/>
+<text x="359.0" y="422" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">6</text>
 <text x="359.0" y="462" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">Sat</text>
-<rect x="400" y="376" width="42" height="65" rx="3" fill="#3fb950"/>
-<text x="421.0" y="370" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">25</text>
+<rect x="400" y="394" width="42" height="47" rx="3" fill="#3fb950"/>
+<text x="421.0" y="388" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">21</text>
 <text x="421.0" y="462" font-size="12" fill="#a4b1c1" font-weight="400" text-anchor="middle">Sun</text>
 <polygon points="612,229 624,233 612,237 600,233" fill="#293443"/>
 <polygon points="599,233 611,237 599,241 587,237" fill="#293443"/>
@@ -252,19 +250,22 @@
 <polygon points="846,349 858,353 846,357 834,353" fill="#293443"/>
 <polygon points="937,329 949,333 937,337 925,333" fill="#293443"/>
 <polygon points="924,333 936,337 924,341 912,337" fill="#293443"/>
-<polygon points="899,330 911,334 911,345 899,341" fill="#238636"/>
-<polygon points="911,334 923,330 923,341 911,345" fill="#196c2e"/>
-<polygon points="911,326 923,330 911,334 899,330" fill="#3fb950"/>
+<polygon points="899,299 911,303 911,345 899,341" fill="#238636"/>
+<polygon points="911,303 923,299 923,341 911,345" fill="#196c2e"/>
+<polygon points="911,295 923,299 911,303 899,299" fill="#7ee787"/>
+<polygon points="886,303 898,307 898,349 886,345" fill="#238636"/>
+<polygon points="898,307 910,303 910,345 898,349" fill="#196c2e"/>
+<polygon points="898,299 910,303 898,307 886,303" fill="#7ee787"/>
 <text x="514" y="392" font-size="17" fill="#58a6ff" font-weight="600" text-anchor="start">Primary languages</text>
 <text x="514" y="414" font-size="14" fill="#a4b1c1" font-weight="400" text-anchor="start">Public repositories excluding forks · top four</text>
-<rect x="514" y="430" width="192.71428571428572" height="10" rx="2" fill="#f1e05a"/>
+<rect x="514" y="430" width="188.2093023255814" height="10" rx="2" fill="#f1e05a"/>
 <text x="514" y="466" font-size="12" fill="#f1e05a" font-weight="400" text-anchor="start">JavaScript 18</text>
-<rect x="707.7142857142858" y="430" width="117.38095238095238" height="10" rx="2" fill="#4493f8"/>
+<rect x="703.2093023255813" y="430" width="114.62790697674419" height="10" rx="2" fill="#4493f8"/>
 <text x="646" y="466" font-size="12" fill="#4493f8" font-weight="400" text-anchor="start">TypeScript 11</text>
-<rect x="826.0952380952382" y="430" width="52.80952380952381" height="10" rx="2" fill="#f78166"/>
+<rect x="818.8372093023255" y="430" width="51.55813953488372" height="10" rx="2" fill="#f78166"/>
 <text x="775" y="466" font-size="12" fill="#f78166" font-weight="400" text-anchor="start">HTML 5</text>
-<rect x="879.904761904762" y="430" width="31.285714285714285" height="10" rx="2" fill="#db61a2"/>
-<text x="853" y="466" font-size="12" fill="#db61a2" font-weight="400" text-anchor="start">C++ 3</text>
-<rect x="912.1904761904764" y="430" width="52.80952380952381" height="10" rx="2" fill="#8b949e"/>
-<text x="917" y="466" font-size="12" fill="#8b949e" font-weight="400" text-anchor="start">Other 5</text>
+<rect x="871.3953488372092" y="430" width="30.53488372093023" height="10" rx="2" fill="#db61a2"/>
+<text x="853" y="466" font-size="12" fill="#db61a2" font-weight="400" text-anchor="start">CSS 3</text>
+<rect x="902.9302325581394" y="430" width="62.06976744186046" height="10" rx="2" fill="#8b949e"/>
+<text x="917" y="466" font-size="12" fill="#8b949e" font-weight="400" text-anchor="start">Other 6</text>
 </svg>
