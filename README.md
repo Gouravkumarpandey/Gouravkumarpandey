@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./developer-header.svg" width="100%" alt="Full Stack Developer and Software Developer — Building scalable web apps, real-time systems and APIs">
+  <img src="./developer-header.svg" width="100%" alt="Full Stack Developer, Software Developer, Blockchain Enthusiast — Building scalable web apps, real-time systems and APIs">
 </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Gouravkumarpandey&amp;label=PROFILE%20VIEWS&amp;color=1075ad&amp;style=for-the-badge" alt="Profile views">
