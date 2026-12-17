@@ -1,4 +1,9 @@
-<img src="./scrolling-intro.svg" width="100%" alt="Hey, I’m Gourav Kumar Pandey! Software Developer and Full Stack Developer">
+<p align="center">
+  <img src="./developer-header.svg" width="100%" alt="Full Stack Developer and Software Developer — Building scalable web apps, real-time systems and APIs">
+</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Gouravkumarpandey&amp;label=PROFILE%20VIEWS&amp;color=1075ad&amp;style=for-the-badge" alt="Profile views">
+</p>
 
 Hey, I’m **Gourav Kumar Pandey**, a software developer working with the **MERN stack, Spring Boot, TypeScript, and blockchain**. I build full-stack web applications and decentralized apps, use WebSockets for real-time updates, and design REST APIs with JWT authentication and role-based access control.
 
