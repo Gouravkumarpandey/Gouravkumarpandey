@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="128" viewBox="0 0 900 128" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', monospace">
-<title>Hello, I am Gourav Kumar Pandey · Software Developer · Blockchain Enthusiast</title>
+<title>Hello, I am Gourav Kumar Pandey · Software Developer</title>
 <style>
 .role{fill:#198bd0;font-size:29px;font-weight:700}
 .focus{fill:#24292f;font-size:18px;font-weight:600}
@@ -7,15 +7,14 @@
 @media(prefers-color-scheme:dark){.focus{fill:#f0f6fc}.rule{stroke:#30363d}.role{fill:#379fde}}
 .kw{fill:#a626a4}.str{fill:#0969aa}
 @media(prefers-color-scheme:dark){.kw{fill:#ff7b72}.str{fill:#a5d6ff}}
-@keyframes slide{0%,26%{transform:translateY(0)}33.333%,59%{transform:translateY(-72px)}66.667%,92%{transform:translateY(-144px)}100%{transform:translateY(-216px)}}
-@media(prefers-reduced-motion:no-preference){.roll{animation:slide 12s ease-in-out infinite}}
+@keyframes slide{0%,39%{transform:translateY(0)}50%,89%{transform:translateY(-72px)}100%{transform:translateY(-144px)}}
+@media(prefers-reduced-motion:no-preference){.roll{animation:slide 8s ease-in-out infinite}}
 </style>
 <clipPath id="window"><rect width="900" height="72"/></clipPath>
 <g clip-path="url(#window)"><g class="role roll">
 <text x="450" y="46">console.<tspan class="kw">log</tspan>(<tspan class="str">"Hello, I am Gourav Kumar Pandey"</tspan>);</text>
 <text x="450" y="118">console.<tspan class="kw">log</tspan>(<tspan class="str">"Software Developer"</tspan>);</text>
-<text x="450" y="190">console.<tspan class="kw">log</tspan>(<tspan class="str">"Blockchain Enthusiast"</tspan>);</text>
-<text x="450" y="262">console.<tspan class="kw">log</tspan>(<tspan class="str">"Hello, I am Gourav Kumar Pandey"</tspan>);</text>
+<text x="450" y="190">console.<tspan class="kw">log</tspan>(<tspan class="str">"Hello, I am Gourav Kumar Pandey"</tspan>);</text>
 </g></g>
 <path class="rule" d="M0 77.5H900"/>
 <text class="focus" x="450" y="114"><tspan fill="#198bd0">// </tspan>Designing backend services for low latency and high availability</text>
