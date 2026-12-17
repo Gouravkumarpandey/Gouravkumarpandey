@@ -5,14 +5,14 @@
 .focus{fill:#24292f;font-size:18px;font-weight:600}
 .rule{stroke:#d0d7de}
 @media(prefers-color-scheme:dark){.focus{fill:#f0f6fc}.rule{stroke:#30363d}.role{fill:#379fde}}
-@keyframes slide{0%,39%{transform:translateX(0)}50%,89%{transform:translateX(900px)}100%{transform:translateX(1800px)}}
+@keyframes slide{0%,39%{transform:translateY(0)}50%,89%{transform:translateY(-72px)}100%{transform:translateY(-144px)}}
 @media(prefers-reduced-motion:no-preference){.roll{animation:slide 9s ease-in-out infinite}}
 </style>
 <clipPath id="window"><rect width="900" height="72"/></clipPath>
 <g clip-path="url(#window)"><g class="role roll">
 <text x="450" y="48">&lt;Full Stack Developer /&gt;</text>
-<text x="-450" y="48">&lt;Software Developer /&gt;</text>
-<text x="-1350" y="48">&lt;Full Stack Developer /&gt;</text>
+<text x="450" y="120">&lt;Software Developer /&gt;</text>
+<text x="450" y="192">&lt;Full Stack Developer /&gt;</text>
 </g></g>
 <path class="rule" d="M0 77.5H900"/>
 <text class="focus" x="450" y="114"><tspan fill="#198bd0">// </tspan>Building scalable web apps, real-time systems and APIs</text>
