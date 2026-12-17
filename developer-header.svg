@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="128" viewBox="0 0 900 128" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', monospace">
-<title>Full Stack Developer, Software Developer, Blockchain Enthusiast</title>
+<title>Hello, I am Gourav Kumar Pandey · Software Developer · Blockchain Enthusiast</title>
 <style>
-.role{fill:#198bd0;font-size:32px;font-weight:700}
+.role{fill:#198bd0;font-size:29px;font-weight:700}
 .focus{fill:#24292f;font-size:18px;font-weight:600}
 .rule{stroke:#d0d7de}
 @media(prefers-color-scheme:dark){.focus{fill:#f0f6fc}.rule{stroke:#30363d}.role{fill:#379fde}}
@@ -12,10 +12,10 @@
 </style>
 <clipPath id="window"><rect width="900" height="72"/></clipPath>
 <g clip-path="url(#window)"><g class="role roll">
-<text x="450" y="48"><tspan class="kw">const</tspan> role = <tspan class="str">"Full Stack Developer"</tspan>;</text>
-<text x="450" y="120"><tspan class="kw">const</tspan> role = <tspan class="str">"Software Developer"</tspan>;</text>
-<text x="450" y="192"><tspan class="kw">const</tspan> role = <tspan class="str">"Blockchain Enthusiast"</tspan>;</text>
-<text x="450" y="264"><tspan class="kw">const</tspan> role = <tspan class="str">"Full Stack Developer"</tspan>;</text>
+<text x="450" y="46">console.<tspan class="kw">log</tspan>(<tspan class="str">"Hello, I am Gourav Kumar Pandey"</tspan>);</text>
+<text x="450" y="118">console.<tspan class="kw">log</tspan>(<tspan class="str">"Software Developer"</tspan>);</text>
+<text x="450" y="190">console.<tspan class="kw">log</tspan>(<tspan class="str">"Blockchain Enthusiast"</tspan>);</text>
+<text x="450" y="262">console.<tspan class="kw">log</tspan>(<tspan class="str">"Hello, I am Gourav Kumar Pandey"</tspan>);</text>
 </g></g>
 <path class="rule" d="M0 77.5H900"/>
 <text class="focus" x="450" y="114"><tspan fill="#198bd0">// </tspan>Building scalable web apps, real-time systems and APIs</text>
