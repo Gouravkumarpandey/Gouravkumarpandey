@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./developer-header.svg" width="100%" alt="Hello, I am Gourav Kumar Pandey · Software Developer · Blockchain Enthusiast — Designing backend services for low latency and high availability">
+  <img src="./developer-header.svg" width="100%" alt="Hello, I am Gourav Kumar Pandey · Software Developer — Designing backend services for low latency and high availability">
 </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Gouravkumarpandey&amp;label=PROFILE%20VIEWS&amp;color=1075ad&amp;style=for-the-badge" alt="Profile views">
