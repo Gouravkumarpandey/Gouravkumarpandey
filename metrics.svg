@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="498" viewBox="0 0 1000 498" font-family="DejaVu Sans, sans-serif">
 <rect x="0" y="0" width="1000" height="498" rx="16" fill="#0d1117"/>
 <text x="28" y="36" font-size="17" fill="#58a6ff" font-weight="600" text-anchor="start">GitHub overview</text>
-<text x="970" y="36" font-size="14" fill="#a4b1c1" font-weight="400" text-anchor="end">20 Dec 2026</text>
+<text x="970" y="36" font-size="14" fill="#a4b1c1" font-weight="400" text-anchor="end">21 Dec 2026</text>
 <text x="28" y="82" font-size="30" fill="#f0f6fc" font-weight="700" text-anchor="start">58</text>
 <text x="28" y="106" font-size="14" fill="#a4b1c1" font-weight="400" text-anchor="start">Public repositories</text>
 <text x="272" y="82" font-size="30" fill="#f0f6fc" font-weight="700" text-anchor="start">10</text>
@@ -83,16 +83,16 @@
 <polygon points="547,257 559,261 547,265 535,261" fill="#293443"/>
 <polygon points="638,237 650,241 638,245 626,241" fill="#293443"/>
 <polygon points="625,241 637,245 625,249 613,245" fill="#293443"/>
-<polygon points="612,245 624,249 612,253 600,249" fill="#293443"/>
+<polygon points="600,218 612,222 612,253 600,249" fill="#238636"/>
+<polygon points="612,222 624,218 624,249 612,253" fill="#196c2e"/>
+<polygon points="612,214 624,218 612,222 600,218" fill="#7ee787"/>
 <polygon points="599,249 611,253 599,257 587,253" fill="#293443"/>
 <polygon points="586,253 598,257 586,261 574,257" fill="#293443"/>
 <polygon points="573,257 585,261 573,265 561,261" fill="#293443"/>
 <polygon points="560,261 572,265 560,269 548,265" fill="#293443"/>
 <polygon points="651,241 663,245 651,249 639,245" fill="#293443"/>
 <polygon points="638,245 650,249 638,253 626,249" fill="#293443"/>
-<polygon points="613,222 625,226 625,257 613,253" fill="#238636"/>
-<polygon points="625,226 637,222 637,253 625,257" fill="#196c2e"/>
-<polygon points="625,218 637,222 625,226 613,222" fill="#7ee787"/>
+<polygon points="625,249 637,253 625,257 613,253" fill="#293443"/>
 <polygon points="612,253 624,257 612,261 600,257" fill="#293443"/>
 <polygon points="599,257 611,261 599,265 587,261" fill="#293443"/>
 <polygon points="586,261 598,265 586,269 574,265" fill="#293443"/>
@@ -194,16 +194,16 @@
 <polygon points="794,309 806,313 794,317 782,313" fill="#293443"/>
 <polygon points="781,313 793,317 781,321 769,317" fill="#293443"/>
 <polygon points="768,317 780,321 768,325 756,321" fill="#293443"/>
-<polygon points="755,321 767,325 755,329 743,325" fill="#293443"/>
+<polygon points="743,283 755,287 755,329 743,325" fill="#238636"/>
+<polygon points="755,287 767,283 767,325 755,329" fill="#196c2e"/>
+<polygon points="755,279 767,283 755,287 743,283" fill="#7ee787"/>
 <polygon points="846,301 858,305 846,309 834,305" fill="#293443"/>
 <polygon points="833,305 845,309 833,313 821,309" fill="#293443"/>
 <polygon points="820,309 832,313 820,317 808,313" fill="#293443"/>
 <polygon points="807,313 819,317 807,321 795,317" fill="#293443"/>
 <polygon points="794,317 806,321 794,325 782,321" fill="#293443"/>
 <polygon points="781,321 793,325 781,329 769,325" fill="#293443"/>
-<polygon points="756,287 768,291 768,333 756,329" fill="#238636"/>
-<polygon points="768,291 780,287 780,329 768,333" fill="#196c2e"/>
-<polygon points="768,283 780,287 768,291 756,287" fill="#7ee787"/>
+<polygon points="768,325 780,329 768,333 756,329" fill="#293443"/>
 <polygon points="859,305 871,309 859,313 847,309" fill="#293443"/>
 <polygon points="846,309 858,313 846,317 834,313" fill="#293443"/>
 <polygon points="833,313 845,317 833,321 821,317" fill="#293443"/>
@@ -212,16 +212,16 @@
 <polygon points="794,325 806,329 794,333 782,329" fill="#293443"/>
 <polygon points="781,329 793,333 781,337 769,333" fill="#293443"/>
 <polygon points="872,309 884,313 872,317 860,313" fill="#293443"/>
-<polygon points="859,313 871,317 859,321 847,317" fill="#293443"/>
+<polygon points="847,275 859,279 859,321 847,317" fill="#238636"/>
+<polygon points="859,279 871,275 871,317 859,321" fill="#196c2e"/>
+<polygon points="859,271 871,275 859,279 847,275" fill="#7ee787"/>
 <polygon points="846,317 858,321 846,325 834,321" fill="#293443"/>
 <polygon points="833,321 845,325 833,329 821,325" fill="#293443"/>
 <polygon points="820,325 832,329 820,333 808,329" fill="#293443"/>
 <polygon points="807,329 819,333 807,337 795,333" fill="#293443"/>
 <polygon points="794,333 806,337 794,341 782,337" fill="#293443"/>
 <polygon points="885,313 897,317 885,321 873,317" fill="#293443"/>
-<polygon points="860,279 872,283 872,325 860,321" fill="#238636"/>
-<polygon points="872,283 884,279 884,321 872,325" fill="#196c2e"/>
-<polygon points="872,275 884,279 872,283 860,279" fill="#7ee787"/>
+<polygon points="872,317 884,321 872,325 860,321" fill="#293443"/>
 <polygon points="859,321 871,325 859,329 847,325" fill="#293443"/>
 <polygon points="846,325 858,329 846,333 834,329" fill="#293443"/>
 <polygon points="833,329 845,333 833,337 821,333" fill="#293443"/>
@@ -243,22 +243,16 @@
 <polygon points="833,345 845,349 833,353 821,349" fill="#293443"/>
 <polygon points="924,325 936,329 924,333 912,329" fill="#293443"/>
 <polygon points="911,329 923,333 911,337 899,333" fill="#293443"/>
-<polygon points="898,333 910,337 898,341 886,337" fill="#293443"/>
-<polygon points="885,337 897,341 885,345 873,341" fill="#293443"/>
+<polygon points="886,295 898,299 898,341 886,337" fill="#238636"/>
+<polygon points="898,299 910,295 910,337 898,341" fill="#196c2e"/>
+<polygon points="898,291 910,295 898,299 886,295" fill="#7ee787"/>
+<polygon points="873,299 885,303 885,345 873,341" fill="#238636"/>
+<polygon points="885,303 897,299 897,341 885,345" fill="#196c2e"/>
+<polygon points="885,295 897,299 885,303 873,299" fill="#7ee787"/>
 <polygon points="872,341 884,345 872,349 860,345" fill="#293443"/>
 <polygon points="859,345 871,349 859,353 847,349" fill="#293443"/>
 <polygon points="846,349 858,353 846,357 834,353" fill="#293443"/>
 <polygon points="937,329 949,333 937,337 925,333" fill="#293443"/>
-<polygon points="924,333 936,337 924,341 912,337" fill="#293443"/>
-<polygon points="899,299 911,303 911,345 899,341" fill="#238636"/>
-<polygon points="911,303 923,299 923,341 911,345" fill="#196c2e"/>
-<polygon points="911,295 923,299 911,303 899,299" fill="#7ee787"/>
-<polygon points="886,303 898,307 898,349 886,345" fill="#238636"/>
-<polygon points="898,307 910,303 910,345 898,349" fill="#196c2e"/>
-<polygon points="898,299 910,303 898,307 886,303" fill="#7ee787"/>
-<polygon points="885,345 897,349 885,353 873,349" fill="#293443"/>
-<polygon points="872,349 884,353 872,357 860,353" fill="#293443"/>
-<polygon points="859,353 871,357 859,361 847,357" fill="#293443"/>
 <text x="514" y="392" font-size="17" fill="#58a6ff" font-weight="600" text-anchor="start">Primary languages</text>
 <text x="514" y="414" font-size="14" fill="#a4b1c1" font-weight="400" text-anchor="start">Public repositories excluding forks · top four</text>
 <rect x="514" y="430" width="188.2093023255814" height="10" rx="2" fill="#f1e05a"/>
